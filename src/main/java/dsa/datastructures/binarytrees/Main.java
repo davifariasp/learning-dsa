@@ -18,11 +18,16 @@ public class Main {
 //             1  7   15
 
         System.out.println("Search 4: " + bt.search(4));
-        System.out.println("Search 6: " + bt.search(6));
+        System.out.println("Search 6: " + bt.search(7));
 
 
         System.out.println("Preorder: " + bt.preorderTraversal());
         System.out.println("Inorder: " + bt.inorderTraversal());
         System.out.println("Postorder: " + bt.postorderTraversal());
+
+        System.out.println("DFS 4: " + bt.dfs(4));
+        System.out.println("DFS 7: " + bt.dfs(7));
+
+        System.out.println("BFS 15: " + bt.bfs(15));
     }
 }
